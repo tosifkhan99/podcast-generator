@@ -1,0 +1,205 @@
+{
+  "video": "video/background.mp4",
+  "title": "Trump, Obama, Biden having a standup meeting",
+  "characters": [
+    {
+      "name": "donaldtrump",
+      "actions_path": "actions/donaldtrump"
+    },
+    {
+      "name": "barackobama",
+      "actions_path": "actions/barackobama"
+    },
+    {
+      "name": "joebiden",
+      "actions_path": "actions/joebiden"
+    }
+  ],
+  "dialogue": [
+    {
+      "character": "donaldtrump",
+      "action": "excited",
+      "text": "Hellooo, Everyone, How you doin?, Today we have, Barack jo mama, and Sleepy joe with us"
+    },
+    {
+      "character": "barackobama",
+      "action": "angry",
+      "text": "its Obama... Barack Obama with a B... Dumbass!"
+    },
+    {
+      "character": "donaldtrump",
+      "action": "laugh",
+      "text": "Shut up.. Obama, Do you want ICE team to visit your house?"
+    },
+    {
+      "character": "joebiden",
+      "action": "excited",
+      "text": "ICE? Did someone said Ice cream? I want Chocolate flavour."
+    },
+    {
+      "character": "donaldtrump",
+      "action": "angry",
+      "text": "Shut up Sleepy joe... elders are talking, go! its time for you after breakfast nap"
+    },
+    {
+      "character": "barackobama",
+      "action": "eye_roll",
+      "text": "Oh my gosh!, Please god kill me.. I cannot endure these fools again"
+    },
+    {
+      "character": "donaldtrump",
+      "action": "eye_roll",
+      "text": "Whatever, can we just please start todays standup..?"
+    },
+    {
+      "character": "barackobama",
+      "action": "normal",
+      "text": "Okay I go first.. so Yesterday there was this validation bug.. that was preventing the new user registration.. i have fixed that regex pattern responsible for handling it.."
+    },
+    {
+      "character": "joebiden",
+      "action": "surprised",
+      "text": "Bug? where... i dont like bugs, specially Rats... they are gross"
+    },
+    {
+      "character": "barackobama",
+      "action": "mad",
+      "text": "Stop interrupting me joe... Listen to me guys please.. and Rats are not bugs"
+    },
+    {
+      "character": "donaldtrump",
+      "action": "taunt",
+      "text": "is this how you going to make america great again? Jo mama.."
+    },
+    {
+      "character": "barackobama",
+      "action": "no",
+      "text": "Can you please stop calling me that?"
+    },
+    {
+      "character": "joebiden",
+      "action": "normal",
+      "text": "Who is jo mama?"
+    },
+    {
+      "character": "barackobama",
+      "action": "no",
+      "text": "Joe you will get your turn.. please shut up now"
+    },
+    {
+      "character": "barackobama",
+      "action": "angry",
+      "text": "Who hired these guys.. I going resign.. Jesus"
+    },
+    {
+      "character": "donaldtrump",
+      "action": "smile",
+      "text": "Elon musk hired us, LOL, Ok so i am going next... Hello America"
+    },
+    {
+      "character": "barackobama",
+      "action": "normal",
+      "text": "Donald we are just three people here.."
+    },
+    {
+      "character": "donaldtrump",
+      "action": "eye_roll",
+      "text": "Whatever.. shut up!"
+    },
+    {
+      "character": "donaldtrump",
+      "action": "excited",
+      "text": "So yesterday, I added another 25 percent tariff to india, now its a total of 50 percent, apparently i dont have much work to do today, so maybe thinking imposing another 19 percent, making it a total of 69 percent HAHAHA!!"
+    },
+    {
+      "character": "donaldtrump",
+      "action": "laugh",
+      "text": "Thank You for your attention to this matter"
+    },
+    {
+      "character": "donaldtrump",
+      "action": "normal",
+      "text": "Joe ?? its your turn please go ahead."
+    },
+    {
+      "character": "barackobama",
+      "action": "normal",
+      "text": "I wanted a president role too, but the script writer suddenly gave me a role of Software engineer."
+    },
+    {
+      "character": "donaldtrump",
+      "action": "normal",
+      "text": "Joe ?? are you awake?"
+    },
+    {
+      "character": "donaldtrump",
+      "action": "eye_roll",
+      "text": "Can somebody please call Joe?"
+    },
+    {
+      "character": "barackobama",
+      "action": "normal",
+      "text": "I just called him.... he said he is taking a loo"
+    },
+    {
+      "character": "donaldtrump",
+      "action": "surprised",
+      "text": "Loo ? what ? is he british ?"
+    },
+    {
+      "character": "barackobama",
+      "action": "no",
+      "text": "no donald, his memory lost again, we need to remind him that he is a president"
+    },
+    {
+      "character": "donaldtrump",
+      "action": "taunt",
+      "text": "X president, Jo Mama..."
+    },
+    {
+      "character": "barackobama",
+      "action": "mad",
+      "text": "Call me one more time, and i will shave the remaining hairs from your head"
+    },
+    {
+      "character": "joebiden",
+      "action": "normal",
+      "text": "are we going to India?"
+    },
+    {
+      "character": "donaldtrump",
+      "action": "normal",
+      "text": "Joe please... we are having a standup right now, please tell us what have you done yesterday and what are you going to do next."
+    },
+    {
+      "character": "joebiden",
+      "action": "normal",
+      "text": "Oh Yes, So yesterday, i wrote the user story for our new feature of letting the user remind about what they were doing."
+    },
+    {
+      "character": "donaldtrump",
+      "action": "normal",
+      "text": "Really!! That was impressive joe ?"
+    },
+    {
+      "character": "barackobama",
+      "action": "taunt",
+      "text": "Atleast someone is working here"
+    },
+    {
+      "character": "donaldtrump",
+      "action": "eye_roll",
+      "text": "Jo Mama"
+    },
+    {
+      "character": "barackobama",
+      "action": "eye_roll",
+      "text": "I am going to HR for this matter now."
+    },
+    {
+      "character": "donaldtrump",
+      "action": "laugh",
+      "text": "She is deported by ICE, hehehehe"
+    }
+  ]
+}
